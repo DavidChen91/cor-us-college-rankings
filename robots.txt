@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://davidchen91.github.io/cor-us-college-rankings/sitemap.xml
